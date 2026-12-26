@@ -7,5 +7,6 @@ city: Marseille
 street: ""
 housenumber: "7"
 phone: ""
-opening_hours: Mo-Sa 07:30-23:00; Su 08:30-23:00
+opening_hours: Mo-Sa 07:30-23:00; Su 08:30-23:00; 2026 Dec 31 08:00-19:00; 2026 Dec
+    25 08:00-20:00; 2027 Jan 01 08:00-20:00
 website: ""

@@ -7,5 +7,6 @@ city: Avignon
 street: Rue Alexandre Blanc
 housenumber: "49"
 phone: +33 7 49 50 09 28
-opening_hours: Mo-We 18:15-20:45; Th 18:45-21:15; Fr 15:00-19:30; Sa 10:00-12:00
+opening_hours: Mo,We 18:00-20:30; Tu 10:00-12:30; Th 18:30-20:00; Fr 15:00-19:30;
+    Sa 10:00-15:30
 website: https://gemlacoop.fr
